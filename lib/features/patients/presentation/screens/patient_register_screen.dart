@@ -299,6 +299,7 @@ class _PatientRegisterScreenState extends State<PatientRegisterScreen> {
                                 extra: PatientModel(
                                   name: nameController.text,
                                   phone: phoneController.text,
+                                  address: addressController.text,
                                 ),
                               );
                             },

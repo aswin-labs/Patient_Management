@@ -102,7 +102,7 @@ class _PdfScreenState extends State<PdfScreen> {
                             style: pw.TextStyle(fontWeight: pw.FontWeight.bold),
                           ),
                           pw.SizedBox(width: 20),
-                          pw.Text('Nadakkave, Kozhikode'),
+                          pw.Text(widget.patient.address??""),
                         ],
                       ),
                       pw.Row(
