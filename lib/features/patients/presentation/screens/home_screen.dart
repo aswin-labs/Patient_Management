@@ -125,7 +125,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   Consumer<PatientsProvider>(
                     builder: (context, provider, _) {
                       if (provider.isLoading) {
-                        return const Center(child: CircularProgressIndicator());
+                        return const Center(child: CircularProgressIndicator(color: Color(0xFF006837),));
                       }
 
                       if (provider.patients.isEmpty) {
